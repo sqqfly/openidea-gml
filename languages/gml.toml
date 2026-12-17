@@ -1,0 +1,5 @@
+id = "gml"
+name = "Tribon Geometry Macro Language"
+extensions = ["gml", "mac"]
+line-comment = "!"
+indent = { tab-size = 4, insert-spaces = true }

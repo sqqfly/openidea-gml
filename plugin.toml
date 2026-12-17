@@ -1,0 +1,19 @@
+id = "sqqfly.gml"
+name = "Tribon GML Support"
+version = "0.1.4"
+description = "Syntax highlighting, macro outline and folding for Tribon Geometry Macro Language files."
+authors = ["sqgfly"]
+license = "Apache-2.0"
+categories = ["languages"]
+engines.openidea = "^1.0"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:gml"]
+
+[[contributes.languages]]
+path = "languages/gml.toml"
+
+[[contributes.fileIcons]]
+id = "gml"
+patterns = ["*.gml", "*.mac"]
+icon = "icons/gml.svg"
+iconDark = "icons/gml_dark.svg"
